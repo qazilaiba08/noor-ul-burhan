@@ -1,0 +1,7 @@
+{
+  "name": "Noor ul Burhan",
+  "description": "A comprehensive Quran Kareem community app for learning, listening, tafseer, and Islamic resources with a clean, spiritual aesthetic.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
